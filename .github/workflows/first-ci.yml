@@ -1,0 +1,16 @@
+name: My first CI
+
+on: [push]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get my code
+        uses: actions/checkout@v4
+
+      - name: Say hello
+        run: echo "Hello KG, CI is running!"
+
+      - name: Show my SQL queries
+        run: cat queries.sql

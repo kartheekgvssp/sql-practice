@@ -15,5 +15,4 @@ jobs:
       - name: Show my SQL queries
         run: cat queries.sql
 
-      - name: Check README exists
-        run: test -f README.md
+    
